@@ -1,0 +1,321 @@
+Company,Tier,Total LCAs,Mktg LCAs,Median Salary,Top Occupation,Top City,Biz Mktg Sponsor
+Cognizant Technology Solutions Us Corp,Top Sponsor (non-SDE),1961,0,116646,Computer Systems Engineers/Architects,"Plano, TX",No
+Ernst & Young U.S. Llp,Top Sponsor (non-SDE),1265,0,158076,Accountants and Auditors,"New York, NY",No
+Wipro Limited,Top Sponsor (non-SDE),950,0,105000,Computer Systems Engineers/Architects,"East Brunswick, NJ",No
+Tata Consultancy Services Limited,Top Sponsor (non-SDE),861,0,90022,Computer Systems Engineers/Architects,"Atlanta, GA",No
+Deloitte Consulting Llp,Top Sponsor (non-SDE),780,0,150072,Management Analysts,"New York, NY",No
+Amazon.Com Services Llc,Tier 1,758,46,142800,Business Intelligence Analysts,"Seattle, WA",Yes
+Ibm Corporation,Top Sponsor (non-SDE),650,0,130000,Computer Systems Engineers/Architects,"Armonk, NY",No
+Kforce Inc.,Top Sponsor (non-SDE),541,0,124753,Computer Systems Engineers/Architects,"Tampa, FL",No
+Slalom Llc,Top Sponsor (non-SDE),437,0,149900,Management Analysts,"San Francisco, CA",No
+Bny Mellon,Top Sponsor (non-SDE),378,0,130000,Information Technology Project Managers,"Pittsburgh, PA",No
+Dxc Technology Services Llc,Top Sponsor (non-SDE),357,0,107432,Computer Systems Engineers/Architects,"Tysons, VA",No
+Conduent Business Services Llc,Top Sponsor (non-SDE),350,0,105768,Computer Systems Engineers/Architects,"Florham Park, NJ",No
+Tata Consultancy Services (Tcs) Llc,Top Sponsor (non-SDE),346,0,89398,Computer Systems Engineers/Architects,"Edison, NJ",No
+Leidos Inc,Top Sponsor (non-SDE),323,0,129063,Computer Systems Engineers/Architects,"Reston, VA",No
+Ascendion Inc.,Top Sponsor (non-SDE),320,0,115000,Computer Systems Engineers/Architects,"Basking Ridge, NJ",No
+Microsoft Corporation,Tier 1,318,43,176227,Data Scientists,"Redmond, WA",Yes
+Johnson & Johnson,Top Sponsor (non-SDE),316,0,161346,Biostatisticians,"Titusville, NJ",No
+Bmc Software Inc.,Top Sponsor (non-SDE),288,0,119000,Computer Systems Engineers/Architects,"Houston, TX",No
+Virtusa Corporation,Top Sponsor (non-SDE),280,0,110000,Computer Systems Engineers/Architects,"Southborough, MA",No
+"Meta Platforms, Inc",Tier 1,191,17,201465,Data Scientists,"Menlo Park, CA",Yes
+Infosys Limited,Tier 3,181,3,98550,Management Analysts,"Richardson, TX",Yes
+Ust Global Inc,Top Sponsor (non-SDE),180,0,110000,Computer Systems Engineers/Architects,"Aliso Viejo, CA",No
+Google Llc,Tier 1,153,50,184000,Sales Engineers,"Mountain View, CA",Yes
+Jpmorgan Chase & Co.,Tier 3,143,2,160000,Data Scientists,"New York, NY",Yes
+Apple Inc.,Tier 2,134,4,175734,Data Scientists,"Cupertino, CA",Yes
+University Of Washington,Top Sponsor (non-SDE),120,0,92000,"Medical Scientists, Except Epidemiologists","Seattle, WA",No
+University Of California San Diego,Top Sponsor (non-SDE),110,0,95000,"Medical Scientists, Except Epidemiologists","La Jolla, CA",No
+University Of Illinois,Top Sponsor (non-SDE),100,0,88000,"Engineering Teachers, Postsecondary","Urbana, IL",No
+"Amazon Web Services, Inc.",Tier 1,98,14,152237,Business Intelligence Analysts,"Seattle, WA",Yes
+University Of California Davis,Top Sponsor (non-SDE),85,0,90000,"Medical Scientists, Except Epidemiologists","Davis, CA",No
+Salesforce Inc.,Tier 1,85,15,175000,Sales Engineers,"San Francisco, CA",Yes
+Indiana University,Top Sponsor (non-SDE),78,0,75000,"Engineering Teachers, Postsecondary","Bloomington, IN",No
+Bytedance Inc.,Tier 1,70,23,181500,Data Scientists,"San Jose, CA",Yes
+Tiktok Inc.,Tier 1,66,12,158808,Data Scientists,"San Jose, CA",Yes
+North Carolina State University,Top Sponsor (non-SDE),65,0,85000,"Engineering Teachers, Postsecondary","Raleigh, NC",No
+Boston Consulting Group Inc.,Tier 3,64,3,210000,Management Analysts,"New York, NY",Yes
+Oregon Health & Science University,Top Sponsor (non-SDE),64,0,90000,"Medical Scientists, Except Epidemiologists","Portland, OR",No
+Nvidia Corporation,Tier 1,62,10,208062,Architectural and Engineering Managers,"Santa Clara, CA",Yes
+Oregon State University,Top Sponsor (non-SDE),55,0,80000,"Engineering Teachers, Postsecondary","Corvallis, OR",No
+The University Of Tennessee,Top Sponsor (non-SDE),51,0,94999,"Engineering Teachers, Postsecondary","Knoxville, TN",No
+Strategic Staffing Solutions L.C.,Top Sponsor (non-SDE),50,0,128960,Information Technology Project Managers,"Detroit, MI",No
+University Of Massachusetts Amherst,Top Sponsor (non-SDE),48,0,82000,"Engineering Teachers, Postsecondary","Amherst, MA",No
+Intuit Inc.,Tier 2,47,5,180508,Operations Research Analysts,"Mountain View, CA",Yes
+University Of Colorado,Top Sponsor (non-SDE),45,0,85000,"Engineering Teachers, Postsecondary","Boulder, CO",No
+Capgemini Government Solutions,Top Sponsor (non-SDE),45,0,124000,Computer Systems Engineers/Architects,"Mclean, VA",No
+Oracle America Inc.,Tier 2,45,8,165000,Sales Engineers,"Austin, TX",Yes
+Wsp Usa Inc.,Top Sponsor (non-SDE),42,0,115948,Civil Engineers,"Boston, MA",No
+Texas Tech University,Top Sponsor (non-SDE),40,0,78000,"Engineering Teachers, Postsecondary","Lubbock, TX",No
+Accenture Llp,Tier 3,38,1,162600,Management Analysts,"Nashville, TN",Yes
+Georgia Institute Of Technology,Top Sponsor (non-SDE),38,0,80121,Bioengineers and Biomedical Engineers,"Atlanta, GA",No
+Mirafra Inc,Top Sponsor (non-SDE),38,0,150720,Electrical Engineers,"Austin, TX",No
+Adobe Inc.,Tier 2,37,4,196000,Data Scientists,"San Jose, CA",Yes
+Hexaware Technologies Inc.,Top Sponsor (non-SDE),35,0,113818,Information Technology Project Managers,"Mclean, VA",No
+University Of Colorado Denver,Top Sponsor (non-SDE),35,0,82000,"Medical Scientists, Except Epidemiologists","Aurora, CO",No
+Administrators Of The Tulane Educational Fund,Top Sponsor (non-SDE),35,0,78000,"Medical Scientists, Except Epidemiologists","New Orleans, LA",No
+Iowa State University Of Science And Technology,Top Sponsor (non-SDE),33,0,83366,"Engineering Teachers, Postsecondary","Ames, IA",No
+Tiktok U.S. Data Security Inc.,Tier 3,31,3,185000,Data Scientists,"San Jose, CA",Yes
+University Of Nevada Reno,Top Sponsor (non-SDE),30,0,78000,"Engineering Teachers, Postsecondary","Reno, NV",No
+Research Foundation Of Cuny,Top Sponsor (non-SDE),28,0,75000,"Engineering Teachers, Postsecondary","New York, NY",No
+"Servicenow, Inc.",Tier 1,24,13,148220,Sales Engineers,"Santa Clara, CA",Yes
+Linkedin Corporation,Tier 3,20,3,158201,Operations Research Analysts,"San Francisco, CA",Yes
+Airbnb Inc.,Tier 2,20,4,185000,Data Scientists,"San Francisco, CA",Yes
+T-Mobile Usa Inc.,Tier 3,19,2,160000,Business Intelligence Analysts,"Bellevue, WA",Yes
+Maplebear Inc.,Tier 2,18,6,172500,Statisticians,"New York, NY",Yes
+Doordash Inc.,Tier 2,18,5,170000,Data Scientists,"San Francisco, CA",Yes
+Citibank N.A.,Tier 3,15,2,155000,Data Scientists,"New York, NY",Yes
+Datadog Inc.,Tier 2,15,5,180000,Sales Engineers,"New York, NY",Yes
+Hcl America Inc,Tier 2,13,7,136000,Sales Engineers,"East Brunswick, NJ",Yes
+Siemens Industry Software Inc.,Tier 2,13,9,165000,Sales Engineers,"Santa Clara, CA",Yes
+Kla Corporation,Tier 2,13,4,166147,Architectural and Engineering Managers,"Milpitas, CA",Yes
+Databricks Inc.,Tier 2,13,9,145642,Sales Engineers,"San Francisco, CA",Yes
+Block Inc.,Tier 3,12,1,204015,Data Scientists,"Oakland, CA",Yes
+"Okta, Inc.",Tier 2,12,6,147841,Sales Engineers,"San Francisco, CA",Yes
+Netapp Inc.,Tier 2,12,3,170000,Sales Engineers,"San Jose, CA",Yes
+S&P Global,Tier 3,12,2,155000,Data Scientists,"New York, NY",Yes
+Molex Llc,Tier 2,11,4,120000,Operations Research Analysts,"Rochester Hills, MI",Yes
+"Genentech, Inc.",Tier 3,11,3,159328,Market Research Analysts and Marketing Specialists,"South San Francisco, CA",Yes
+Amazon Advertising Llc,Tier 2,10,4,184500,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Snap Inc.,Tier 3,10,1,150987,Data Scientists,"Palo Alto, CA",Yes
+Hewlett Packard Enterprise,Tier 3,10,2,160000,Data Scientists,"San Jose, CA",Yes
+"Nike, Inc.",Tier 3,9,1,154577,Data Scientists,"Beaverton, OR",Yes
+Td Bank National Association,Tier 3,8,1,131014,Financial Quantitative Analysts,"Mount Laurel, NJ",Yes
+Abbott Laboratories,Tier 3,8,1,140000,Regulatory Affairs Specialists,"Abbott Park, IL",Yes
+Dell Usa L.P.,Tier 3,8,1,140000,Data Scientists,"Round Rock, TX",Yes
+Cloudflare Inc.,Tier 3,8,2,175000,Data Scientists,"San Francisco, CA",Yes
+Openai Opco,Tier 3,8,3,300000,Data Scientists,"San Francisco, CA",Yes
+Zillow Inc.,Tier 3,8,1,152214,Data Scientists,"Seattle, WA",Yes
+California Institute Of Technology,Tier 3,7,1,77250,Financial and Investment Analysts,"Pasadena, CA",Yes
+"Tapestry, Inc.",Tier 3,7,2,82139,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Deel Us Llc,Tier 3,7,2,220000,Management Analysts,"New York, NY",Yes
+Tata Technologies Inc.,Tier 3,6,2,105402,Cost Estimators,"Hagerstown, MD",Yes
+Peak6 Capital Management Llc,Tier 2,6,4,117569,"Securities, Commodities, and Financial Services Sales Agents","Chicago, IL",Yes
+Kikoff Inc.,Tier 3,6,2,200000,Data Scientists,"San Francisco, CA",Yes
+"Synechron, Inc.",Tier 3,6,1,114205,Business Intelligence Analysts,"Piscataway, NJ",Yes
+Trenmor Llc,Tier 3,6,1,108555,Construction Managers,"Dallas, TX",Yes
+Sony Interactive Entertainment,Tier 3,6,2,163000,Data Scientists,"San Mateo, CA",Yes
+Siemens Energy Inc.,Tier 3,6,1,135000,Architectural and Engineering Managers,"Orlando, FL",Yes
+Red Hat Inc.,Tier 3,6,1,155000,Sales Engineers,"Raleigh, NC",Yes
+Marvell Semiconductor Inc.,Tier 3,5,1,179000,Architectural and Engineering Managers,"Santa Clara, CA",Yes
+Hp Inc.,Tier 3,5,1,129376,Data Scientists,"Austin, TX",Yes
+Cepheid,Tier 3,5,1,165000,Quality Control Systems Managers,"Sunnyvale, CA",Yes
+Workato Inc.,Tier 3,5,1,174304,Data Scientists,"Palo Alto, CA",Yes
+Genzyme Corporation,Tier 3,5,3,148762,Marketing Managers,"Cambridge, MA",Yes
+"Odoo, Inc.",Tier 3,5,3,124000,Market Research Analysts and Marketing Specialists,"Brisbane, CA",Yes
+"Indegene, Inc",Tier 3,5,2,118248,Management Analysts,"Princeton, NJ",Yes
+Hitachi Energy Usa,Tier 3,5,1,138000,Architectural and Engineering Managers,"Raleigh, NC",Yes
+Eaton Corporation,Tier 3,5,1,130000,Architectural and Engineering Managers,"Beachwood, OH",Yes
+Anaplan Inc.,Tier 3,5,2,170000,Sales Engineers,"San Francisco, CA",Yes
+F5 Inc.,Tier 3,5,1,165000,Sales Engineers,"Seattle, WA",Yes
+Riot Games Inc.,Tier 3,5,2,160000,Data Scientists,"Los Angeles, CA",Yes
+Barclays Capital,Tier 3,5,1,175000,Financial Quantitative Analysts,"New York, NY",Yes
+Reddit Inc.,Tier 3,5,2,190000,Data Scientists,"San Francisco, CA",Yes
+Confluent Inc.,Tier 3,5,3,180000,Sales Engineers,"Mountain View, CA",Yes
+Indegene Inc,Tier 3,5,2,118248,Management Analysts,"Princeton, NJ",Yes
+Biomarin Pharmaceutical Inc.,Tier 3,4,1,199014,Natural Sciences Managers,"San Rafael, CA",Yes
+Emory Healthcare Inc.,Tier 3,4,3,200000,Marketing Managers,"Atlanta, GA",Yes
+Moyi Inc.,Tier 3,4,3,55000,Public Relations Specialists,"Jersey City, NJ",Yes
+Pgim Inc.,Tier 3,4,1,150000,Data Scientists,"Newark, NJ",Yes
+General Motors,Tier 3,4,2,148776,Sales Engineers,"Warren, MI",Yes
+"The Trade Desk, Inc.",Tier 3,4,1,144500,Data Scientists,"Bellevue, WA",Yes
+Searce Inc.,Tier 3,4,2,93500,Operations Research Analysts,"Houston, TX",Yes
+Bill Operations Llc,Tier 3,4,2,166400,Marketing Managers,"San Jose, CA",Yes
+Suvip Solutions Inc.,Tier 3,4,2,170277,Business Intelligence Analysts,"Princeton, NJ",Yes
+Lexisnexis Risk Solutions Inc.,Tier 3,4,2,156841,Marketing Managers,"Alpharetta, GA",Yes
+Horizon Media,Tier 3,4,2,100000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Enphase Energy,Tier 3,4,1,155000,Marketing Managers,"Fremont, CA",Yes
+Analog Devices,Tier 3,4,1,160000,Architectural and Engineering Managers,"Wilmington, MA",Yes
+Fanatics Holdings,Tier 3,4,2,155000,Data Scientists,"New York, NY",Yes
+Credit Karma,Tier 3,4,2,165000,Data Scientists,"Oakland, CA",Yes
+Teradata Operations,Tier 3,4,1,155000,Sales Engineers,"San Diego, CA",Yes
+H. Lee Moffitt Cancer Center,Tier 3,4,1,95000,Natural Sciences Managers,"Tampa, FL",Yes
+Braze Inc.,Tier 3,4,3,175000,Sales Engineers,"New York, NY",Yes
+Saks.Com Llc,Tier 2,4,4,160857,Marketing Managers,"New York, NY",Yes
+Moloco Inc.,Tier 3,4,1,165200,Data Scientists,"Redwood City, CA",Yes
+Valuable Technologies Inc.,Tier 3,3,1,86778,Statisticians,"Pompano Beach, FL",Yes
+Simon Kucher & Partners Strategy & Marketing Consultants Llc,Tier 3,3,3,187000,Market Research Analysts and Marketing Specialists,"Boston, MA",Yes
+Payward Inc,Tier 3,3,2,150000,"Securities, Commodities, and Financial Services Sales Agents","Saratoga, CA",Yes
+Teksystems Global Services Llc,Tier 3,3,3,124000,Market Research Analysts and Marketing Specialists,"Chicago, IL",Yes
+Halliburton Energy Services Inc.,Tier 3,3,1,158870,Architectural and Engineering Managers,"Houston, TX",Yes
+Stira Pharmaceuticals Llc,Tier 3,3,1,75000,General and Operations Managers,"Fairfield, NJ",Yes
+International Software Systems Inc,Tier 3,3,1,100000,Market Research Analysts and Marketing Specialists,"Greenbelt, MD",Yes
+Altera Corporation,Tier 3,3,1,139797,Architectural and Engineering Managers,"Hillsboro, OR",Yes
+Ashley Global Retail Llc,Tier 3,3,1,117166,Project Management Specialists,"Tampa, FL",Yes
+Druva Inc.,Tier 3,3,1,210000,Marketing Managers,"Santa Clara, CA",Yes
+Sophos Inc.,Tier 3,3,1,122630,Operations Research Analysts,"Davenport, FL",Yes
+Cvent Inc.,Tier 3,3,3,170000,Marketing Managers,"Waltham, MA",Yes
+Securonix Inc.,Tier 3,3,3,136529,Sales Engineers,"Mountain View, CA",Yes
+Circana Llc,Tier 3,3,2,110822,Marketing Managers,"Weymouth, MA",Yes
+Whirlpool Corporation,Tier 3,3,1,150000,Marketing Managers,"Benton Harbor, MI",Yes
+"Ringcentral, Inc.",Tier 3,3,2,230000,Marketing Managers,"Belmont, CA",Yes
+"Arthrex, Inc.",Tier 3,3,1,150000,Business Intelligence Analysts,"Fort Myers, FL",Yes
+Corning Incorporated,Tier 3,3,1,160659,Financial and Investment Analysts,"Scottsdale, AZ",Yes
+Gap Inc.,Tier 3,3,1,153100,Data Scientists,"San Francisco, CA",Yes
+"Cvent, Inc.",Tier 3,3,3,170000,Marketing Managers,"Waltham, MA",Yes
+"Chowbus, Inc.",Tier 3,3,2,90000,Market Research Analysts and Marketing Specialists,"Long Island City, NY",Yes
+"Rubrik, Inc.",Tier 3,3,3,200000,Marketing Managers,"Palo Alto, CA",Yes
+"Remitly, Inc.",Tier 3,3,1,144000,Data Scientists,"Seattle, WA",Yes
+Globallogic Inc.,Tier 3,3,3,155168,Sales Managers,"Santa Clara, CA",Yes
+"Duplocloud, Inc.",Tier 3,3,3,207938,Sales Managers,"San Jose, CA",Yes
+"Circana, Llc",Tier 3,3,2,110822,Marketing Managers,"Weymouth, MA",Yes
+Porton Usa Llc,Tier 3,3,2,115000,Marketing Managers,"San Diego, CA",Yes
+"Fiserv Solutions, Llc",Tier 3,3,1,135533,Data Scientists,"Alpharetta, GA",Yes
+People Tech Group Inc,Tier 3,3,1,100000,Market Research Analysts and Marketing Specialists,"Redmond, WA",Yes
+Dk Media Group,Tier 3,3,2,50000,Market Research Analysts and Marketing Specialists,"Garden Grove, CA",Yes
+Blizzard Entertainment,Tier 3,3,1,150000,Data Scientists,"Irvine, CA",Yes
+Emc Corporation,Tier 3,3,1,155000,Data Scientists,"Hopkinton, MA",Yes
+Technosoft Corporation,Tier 3,3,1,95000,Business Intelligence Analysts,"Southfield, MI",Yes
+Ramp Business Corporation,Tier 3,3,2,185000,Data Scientists,"New York, NY",Yes
+Alcon Vision,Tier 3,3,1,145000,Marketing Managers,"Fort Worth, TX",Yes
+X.Ai Corp.,Tier 3,3,2,250000,Data Scientists,"Palo Alto, CA",Yes
+Liveramp Inc.,Tier 3,3,2,160000,Data Scientists,"San Francisco, CA",Yes
+Doubleverify Inc.,Tier 3,3,2,145000,Data Scientists,"New York, NY",Yes
+Dell Marketing L.P.,Tier 3,3,1,135000,Sales Engineers,"Round Rock, TX",Yes
+Fgs Global,Tier 3,3,2,120000,Public Relations Specialists,"New York, NY",Yes
+Pentagon Federal Credit Union,Tier 3,3,1,130000,Data Scientists,"Tysons, VA",Yes
+Micron Semiconductor Products,Tier 3,3,1,155000,Architectural and Engineering Managers,"Boise, ID",Yes
+Stmicroelectronics,Tier 3,3,1,145000,Architectural and Engineering Managers,"Santa Clara, CA",Yes
+Ochsner Clinic Foundation,Tier 3,3,1,90000,Market Research Analysts and Marketing Specialists,"New Orleans, LA",Yes
+Udemy Inc.,Tier 3,3,2,165000,Data Scientists,"San Francisco, CA",Yes
+Ihs Global,Tier 3,3,1,140000,Data Scientists,"Englewood, CO",Yes
+10X Genomics,Tier 3,3,1,175000,Marketing Managers,"Pleasanton, CA",Yes
+Coreweave Inc.,Tier 3,3,2,200000,Sales Engineers,"Livingston, NJ",Yes
+Brooklyn Nets Llc,Tier 3,3,2,207048,Sales Managers,"Brooklyn, NY",Yes
+Kohlberg Kravis Roberts & Co. L.P.,Tier 3,3,1,195000,Financial Managers,"Miami, FL",Yes
+Mahoraga Vantara Llc,Tier 3,3,3,83200,Market Research Analysts and Marketing Specialists,"Astoria, NY",Yes
+Wood Mackenzie Inc.,Tier 3,3,1,111219,Business Intelligence Analysts,"Boston, MA",Yes
+Mercury Analytics Llc,Tier 3,3,2,104000,Market Research Analysts and Marketing Specialists,"Washington, DC",Yes
+Eisler Capital Us Llc,Tier 3,3,1,150000,Financial and Investment Analysts,"New York, NY",Yes
+Couloir Technology Group Inc,Tier 3,2,2,112902,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Redmond, WA",Yes
+Florida Institute Of Technology,Tier 3,2,1,83656,Public Relations Specialists,"Melbourne, FL",Yes
+Sunny Optical Technology Usa Inc.,Tier 3,2,1,148800,Sales Engineers,"San Jose, CA",Yes
+Keysight Technologies Inc.,Tier 3,2,2,196050,Sales Managers,"Livermore, CA",Yes
+Yash Technologies Inc,Tier 3,2,1,117500,Business Intelligence Analysts,"Urbandale, IA",Yes
+Canary Technologies Corp,Tier 3,2,1,130000,Financial Managers,"New York, NY",Yes
+Hd Consulting Service Llc,Tier 3,2,2,90898,Public Relations Specialists,"New York, NY",Yes
+Nomad Marketing Consulting Llc,Tier 3,2,1,100000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Brandscapes Worldwide Consultancy Llc,Tier 3,2,2,116000,Market Research Analysts and Marketing Specialists,"Atlanta, GA",Yes
+Axxess Consult Inc.,Tier 3,2,1,128250,Market Research Analysts and Marketing Specialists,"Dallas, TX",Yes
+Anysphere Inc.,Tier 3,2,2,893248,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Brooklyn, NY",Yes
+Canadian Imperial Bank Of Commerce,Tier 3,2,2,212500,"Securities, Commodities, and Financial Services Sales Agents","New York, NY",Yes
+Roscommon Analytics Llc,Tier 3,2,2,79144,"Securities, Commodities, and Financial Services Sales Agents","New York, NY",Yes
+Millennium Advisors Llc,Tier 3,2,2,196250,"Securities, Commodities, and Financial Services Sales Agents","Charlotte, NC",Yes
+Bbva Securities Inc.,Tier 3,2,2,289495,"Securities, Commodities, and Financial Services Sales Agents","New York City, NY",Yes
+Deloitte Services Lp,Tier 3,2,2,93706,Market Research Analysts and Marketing Specialists,"Glendale, CA",Yes
+National Capital Legal Services,Tier 3,2,2,97698,Market Research Analysts and Marketing Specialists,"Vienna, VA",Yes
+Institutional Shareholder Services Inc.,Tier 3,2,2,82139,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Ameriprise Financial Inc.,Tier 3,2,1,114300,Data Scientists,"Minneapolis, MN",Yes
+Encloud Services Llc,Tier 3,2,1,82493,Data Scientists,"Westborough, MA",Yes
+Prescient Healthcare Group Inc.,Tier 3,2,1,142727,Market Research Analysts and Marketing Specialists,"Jersey City, NJ",Yes
+Healthedge Software,Tier 3,2,1,190530,Sales Engineers,"Boston, MA",Yes
+Kibo Software Inc.,Tier 3,2,2,184506,Marketing Managers,"Leander, TX",Yes
+Incredible Software Solutions Llc,Tier 3,2,1,82805,Technical Writers,"Dallas, TX",Yes
+Joseph C. Lu Engineering P.C.,Tier 3,2,2,65000,Market Research Analysts and Marketing Specialists,"Buffalo, NY",Yes
+Texas A&M Engineering Experiment Station,Tier 3,2,1,77476,Search Marketing Strategists,"College Station, TX",Yes
+Uop Llc,Tier 3,2,1,168389,Architectural and Engineering Managers,"Tulsa, OK",Yes
+Georgia-Pacific Consumer Products Lp,Tier 3,2,1,92500,Market Research Analysts and Marketing Specialists,"Atlanta, GA",Yes
+Tmeic Corporation Americas,Tier 3,2,1,167013,"Purchasing Agents, Except Wholesale, Retail, and Farm Products","Katy, TX",Yes
+Maesa Llc,Tier 3,2,2,143500,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Jobsohio,Tier 3,2,1,126747,Management Analysts,"Columbus, OH",Yes
+Jfrog Inc.,Tier 3,2,2,160000,Sales Engineers,"Atlanta, GA",Yes
+Viscadia Inc.,Tier 3,2,2,218411,Sales Engineers,"Arlington, VA",Yes
+Masschallenge Inc.,Tier 3,2,1,150841,Marketing Managers,"New York, NY",Yes
+Swiftx Inc,Tier 3,2,1,75750,Logistics Analysts,"Ontario, CA",Yes
+Redis Inc.,Tier 3,2,2,215000,Sales Engineers,"Culver City, CA",Yes
+"Cargill, Incorporated",Tier 3,2,1,134469,General and Operations Managers,"Sidney, OH",Yes
+Workmagic Inc.,Tier 3,2,2,170000,Marketing Managers,"New York, NY",Yes
+Sumeru Inc.,Tier 3,2,1,102000,Market Research Analysts and Marketing Specialists,"Los Angeles, CA",Yes
+Morningstar Inc.,Tier 3,2,1,115163,Market Research Analysts and Marketing Specialists,"Chicago, IL",Yes
+3Amigosit Llc,Tier 3,2,2,38500,Market Research Analysts and Marketing Specialists,"Pawleys Island, SC",Yes
+Revity Llc,Tier 3,2,2,51996,Market Research Analysts and Marketing Specialists,"American Fork, UT",Yes
+"Imperva, Inc.",Tier 3,2,2,237134,Sales Engineers,"San Jose, CA",Yes
+"Ariento, Inc.",Tier 3,2,2,194043,Marketing Managers,"Franklin, TN",Yes
+Voltai Inc.,Tier 3,2,1,242500,Data Scientists,"Atherton, CA",Yes
+"Kateeva, Inc.",Tier 3,2,2,90000,Market Research Analysts and Marketing Specialists,"Newark, CA",Yes
+"Akkodis, Inc.",Tier 3,2,2,132500,Sales Engineers,"Apex, NC",Yes
+"Navan, Inc.",Tier 3,2,2,82139,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Sprinklr Inc.,Tier 3,2,2,177000,Sales Engineers,"Chatham, NJ",Yes
+Iquanti Inc.,Tier 3,2,2,111000,Search Marketing Strategists,"Jersey City, NJ",Yes
+Informatica Llc,Tier 3,2,1,111442,Sales Engineers,"Ashburn, VA",Yes
+Maxcolor Llc,Tier 3,2,2,110000,Marketing Managers,"Oakbrook Terrace, IL",Yes
+"Gen., Llc",Tier 3,2,2,50000,Market Research Analysts and Marketing Specialists,"Gladwyne, PA",Yes
+Marsh Usa Llc,Tier 3,2,1,156450,Search Marketing Strategists,"Livingston, NJ",Yes
+"Conserve Solutions, Inc.",Tier 3,2,2,95605,Sales Engineers,"Houston, TX",Yes
+Resolve Tech Solutions Llc,Tier 3,2,1,115000,Data Scientists,"Irving, TX",Yes
+"Ad Victoriam Solutions, Llc",Tier 3,2,2,89246,Sales Engineers,"Alpharetta, GA",Yes
+Danfoss Power Solutions,Tier 3,2,1,105000,Architectural and Engineering Managers,"Ames, IA",Yes
+Group 1001 Resources,Tier 3,2,2,158000,Financial and Investment Analysts,"Zionsville, IN",Yes
+Blink Health Group,Tier 3,2,2,100000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Active Media Services,Tier 3,2,2,72800,Market Research Analysts and Marketing Specialists,"Walnut Creek, CA",Yes
+Verizon Corporate Resources Group,Tier 3,2,1,163300,Marketing Managers,"Basking Ridge, NJ",Yes
+Unistrut International Corporation,Tier 3,2,2,87000,Marketing Managers,"Perrysburg, OH",Yes
+F&F Fine Wines International,Tier 3,2,2,78000,Market Research Analysts and Marketing Specialists,"Miami, FL",Yes
+O.M.G Entertainment,Tier 3,2,2,46800,Public Relations Specialists,"Los Angeles, CA",Yes
+Mail Media Inc.,Tier 3,2,1,123656,Marketing Managers,"Jersey City, NJ",Yes
+Daikin Comfort Technologies,Tier 3,2,1,95000,Market Research Analysts and Marketing Specialists,"Waller, TX",Yes
+G&J Steel & Tubing,Tier 3,2,2,84000,Market Research Analysts and Marketing Specialists,"Houston, TX",Yes
+Wayflyer Inc.,Tier 3,2,2,185000,Data Scientists,"New York, NY",Yes
+Genscript Usa,Tier 3,2,1,120000,Marketing Managers,"Piscataway, NJ",Yes
+Cirquetech Group,Tier 3,2,2,62500,Market Research Analysts and Marketing Specialists,"Las Vegas, NV",Yes
+Strand Life Sciences,Tier 3,2,2,125000,Market Research Analysts and Marketing Specialists,"San Francisco, CA",Yes
+Energy Recovery,Tier 3,2,1,210000,Sales Managers,"San Leandro, CA",Yes
+Bloom Energy Corporation,Tier 3,2,1,189000,Marketing Managers,"San Jose, CA",Yes
+Lunar Energy,Tier 3,2,1,208000,Sales Engineers,"Mountain View, CA",Yes
+Power Environmental Energy Research Institute,Tier 3,2,2,75000,Market Research Analysts and Marketing Specialists,"Cerritos, CA",Yes
+West Virginia University Medical Corporation,Tier 3,2,1,110000,Marketing Managers,"Morgantown, WV",Yes
+Guthrie Lourdes Hospital,Tier 3,2,1,75000,Market Research Analysts and Marketing Specialists,"Binghamton, NY",Yes
+Howard Hughes Medical Institute,Tier 3,2,1,80000,Natural Sciences Managers,"Chevy Chase, MD",Yes
+Boston Medical Center,Tier 3,2,1,88000,Market Research Analysts and Marketing Specialists,"Boston, MA",Yes
+Texas A&M University-Central Texas,Tier 3,2,1,70000,"Business Teachers, Postsecondary","Killeen, TX",Yes
+University Of Redlands,Tier 3,2,1,85000,"Business Teachers, Postsecondary","Redlands, CA",Yes
+Tripalink Corp,Tier 3,2,2,80000,Market Research Analysts and Marketing Specialists,"Los Angeles, CA",Yes
+Sitime Corporation,Tier 3,2,1,185000,Sales Engineers,"Santa Clara, CA",Yes
+Leviathan Corporation,Tier 3,2,2,75000,Market Research Analysts and Marketing Specialists,"Chicago, IL",Yes
+Rokt Us Corp.,Tier 3,2,2,200000,Marketing Managers,"New York, NY",Yes
+S-Platform Llc,Tier 3,2,2,65000,Market Research Analysts and Marketing Specialists,"Brooklyn, NY",Yes
+Interface Ai Inc.,Tier 3,2,2,150000,Sales Engineers,"Covina, CA",Yes
+Concierge Auctions,Tier 3,2,2,120000,Market Research Analysts and Marketing Specialists,"Austin, TX",Yes
+Alta Talent Inc,Tier 3,2,2,85000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Admarketplace Inc,Tier 3,2,2,130000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Arup Laboratories,Tier 3,2,1,90000,Market Research Analysts and Marketing Specialists,"Salt Lake City, UT",Yes
+New Sun Road P.B.C.,Tier 3,2,2,90000,Market Research Analysts and Marketing Specialists,"Mountain View, CA",Yes
+Gamestop Inc.,Tier 3,2,1,120000,Data Scientists,"Grapevine, TX",Yes
+M&D Properties,Tier 3,2,2,55000,Market Research Analysts and Marketing Specialists,"Los Angeles, CA",Yes
+Dataquad Inc,Tier 3,2,1,95000,Business Intelligence Analysts,"Parsippany, NJ",Yes
+Hero Digital,Tier 3,2,2,120000,Market Research Analysts and Marketing Specialists,"San Francisco, CA",Yes
+Domino Marketing Agency,Tier 3,2,2,75000,Market Research Analysts and Marketing Specialists,"Los Angeles, CA",Yes
+Kepler Cannon,Tier 3,2,2,95000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Fci Usa,Tier 3,2,1,110000,Architectural and Engineering Managers,"Etters, PA",Yes
+Fbg Enterprises Opco,Tier 3,2,2,70000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Paraform Inc.,Tier 3,2,2,150000,Market Research Analysts and Marketing Specialists,"San Francisco, CA",Yes
+Kochava Inc.,Tier 3,2,2,110000,Market Research Analysts and Marketing Specialists,"Sandpoint, ID",Yes
+Ixl Learning,Tier 3,2,1,130000,Data Scientists,"San Mateo, CA",Yes
+Rnbw Holdings,Tier 3,2,2,85000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Last Brand Inc,Tier 3,2,2,95000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Obviouslee Marketing,Tier 3,2,2,65000,Market Research Analysts and Marketing Specialists,"Nashville, TN",Yes
+City Of Brockton,Tier 3,2,1,70000,Market Research Analysts and Marketing Specialists,"Brockton, MA",Yes
+Butcherbox Opco,Tier 3,2,1,120000,Marketing Managers,"Boston, MA",Yes
+Oscilar Inc.,Tier 3,2,2,180000,Data Scientists,"Palo Alto, CA",Yes
+Beverly Rug,Tier 3,2,2,52000,Market Research Analysts and Marketing Specialists,"Los Angeles, CA",Yes
+Pg Golf,Tier 3,2,2,55000,Market Research Analysts and Marketing Specialists,"Atlanta, GA",Yes
+Genscape Inc.,Tier 3,2,1,120000,Data Scientists,"Louisville, KY",Yes
+Guideline Inc.,Tier 3,2,2,160000,Data Scientists,"San Mateo, CA",Yes
+Cesna Group,Tier 3,2,2,70000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Zenmo Group,Tier 3,2,2,65000,Market Research Analysts and Marketing Specialists,"Flushing, NY",Yes
+Rtr Group,Tier 3,2,2,80000,Market Research Analysts and Marketing Specialists,"Brooklyn, NY",Yes
+Infolob Global,Tier 3,2,1,95000,Business Intelligence Analysts,"Dallas, TX",Yes
+Known Global,Tier 3,2,2,110000,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Stirista Llc,Tier 3,2,2,130000,Sales Engineers,"San Antonio, TX",Yes
+Im Pro Makeup Ny Lp,Tier 3,2,2,220000,Marketing Managers,"New York, NY",Yes
+Sliderule Labs Inc.,Tier 3,2,2,225603,Market Research Analysts and Marketing Specialists,"San Francisco, CA",Yes
+Netradyne Inc,Tier 3,2,2,270000,Marketing Managers,"San Francisco, CA",Yes
+Weee! Inc.,Tier 3,2,1,77401,Budget Analysts,"Fremont, CA",Yes
+Tbwa Worldwide Inc.,Tier 3,2,1,105000,Business Intelligence Analysts,"New York, NY",Yes
+Human Rights Watch,Tier 3,2,2,80000,Public Relations Specialists,"New York, NY",Yes
+Wunderman Thompson Llc,Tier 3,2,1,161750,Market Research Analysts and Marketing Specialists,"New York, NY",Yes
+Gps-St Wellness Llc,Tier 3,2,2,66000,Search Marketing Strategists,"Tampa, FL",Yes
+Worldview Incorporated,Tier 3,2,2,265027,Marketing Managers,"San Francisco, CA",Yes
+Zimmer Us Inc.,Tier 3,2,1,133323,Regulatory Affairs Specialists,"East Brunswick, NJ",Yes
+Epsilon Data Management Llc,Tier 3,2,1,105644,Market Research Analysts and Marketing Specialists,"Chicago, IL",Yes
+E&K Sunrise Inc,Tier 3,2,2,47840,Market Research Analysts and Marketing Specialists,"San Bernardino, CA",Yes

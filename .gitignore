@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets — NEVER commit tokens
+*.token
+.notion_token
+
+# Raw data / intermediate files
+h1b_raw_data.json
+build_h1b_json.py
+
+# Claude Code local settings
+.claude/
+
+# Blog post files — keep local, do NOT upload to the repo
+tutorial/07 - Blog Post.md
+tutorial/blog-post.html
+tutorial/blog-post.wordpress.xml
+tutorial/images/
